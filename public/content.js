@@ -370,6 +370,7 @@ const PROJECTS = [
     "featured": false,
     "content": {
       "title": "AnatoLab. Exploring anatomy in 3D.",
+      "image": "./Screenshot%202026-12-07%20180604.png",
       "status": "Computer Graphics project",
       "desc": "A Unity desktop learning app for exploring anatomy and muscles through 3D object selection and information panels.",
       "context": "A Computer Graphics project bringing interactive anatomy exploration to desktop. It combines scene composition, C# programming, and interface design.",

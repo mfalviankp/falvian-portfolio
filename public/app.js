@@ -19,15 +19,16 @@ const demo={running:false,busy:false,tick:0,timer:null,values:Array.from({length
 
 function visibleProjects(){const q=searchTerm.toLocaleLowerCase();return PROJECTS.filter(p=>(selectedFilter==='all'||p.category===selectedFilter)&&(!q||[p.id,p.type,...p.tags,p.content.title,p.content.desc].join(' ').toLocaleLowerCase().includes(q)));}
 function projectVisual(p){
- const label=p.id==='netradar'?'SIMULATED INTERFACE PREVIEW':'CONCEPT VIEW';
+ const isAnatolab=p.id==='anatomy';
+ const label=p.id==='netradar'?'SIMULATED INTERFACE PREVIEW':(isAnatolab?'APPLICATION PREVIEW':'CONCEPT VIEW');
  let inner='';
  if(p.id==='netradar')inner=`<div class="netradar-preview" aria-hidden="true"><div class="preview-head"><span>NETRADAR</span><span>DEMO</span></div><div class="preview-values"><div><span>DOWNLOAD</span><strong>12.4</strong><span>Mbps</span></div><div><span>LATENCY</span><strong>28</strong><span>ms</span></div><div><span>PACKET LOSS</span><strong>0</strong><span>%</span></div></div><svg class="preview-chart" viewBox="0 0 400 90"><path d="M0 30H400M0 60H400M0 89H400" stroke="#29414c" fill="none"/><path d="M0 72L20 67L40 70L60 52L80 57L100 43L120 49L140 21L160 34L180 27L200 50L220 45L240 60L260 47L280 54L300 31L320 37L340 19L360 32L380 21L400 29" fill="none" stroke="#b8f07d" stroke-width="2.5"/></svg><div class="preview-bottom">REST / WEBSOCKET / WI-FI INTELLIGENCE</div></div>`;
  else if(p.id==='suricata')inner='<div class="terminal" aria-hidden="true"><span># Suricata / lab evidence excerpt</span><span class="green">alert icmp ... $HOME_NET</span><span>LAB ICMP Echo Request</span><span class="amber">[Drop] LAB IPS block test page</span><span class="green">"action": "blocked"</span></div>';
  else if(p.id==='open5gs')inner='<div class="core-visual" aria-hidden="true"><span>UE</span><i></i><span>AMF</span><span>SMF</span><span>UPF</span></div><p class="core-note">Open5GS / K3s / Calico</p>';
  else if(p.id==='ospf')inner='<svg class="mini-topology" viewBox="0 0 400 150" role="img" aria-label="OSPF routing area illustration"><path d="M65 80H153L200 40L247 80H335M153 80L200 120L247 80M200 40V120"/><g><circle cx="65" cy="80" r="15"/><circle cx="153" cy="80" r="12"/><circle cx="200" cy="40" r="12"/><circle cx="247" cy="80" r="12"/><circle cx="200" cy="120" r="12"/><circle cx="335" cy="80" r="15"/></g><text x="35" y="121">AREA 1</text><text x="175" y="17">AREA 0</text><text x="309" y="121">AREA 2</text></svg>';
  else if(p.id==='qos')inner='<div class="research-pair" aria-hidden="true"><div>OSPF<small>BASELINE</small></div><div>OSPF + PBR<small>POLICY-BASED</small></div></div><p class="core-note">DELAY / JITTER / LOSS / THROUGHPUT</p>';
- else inner='<div class="anatomy-art" aria-hidden="true"><svg viewBox="0 0 75 140"><circle cx="37" cy="16" r="11"/><path d="M27 30L19 39L12 75L20 78L29 51L28 82L24 129L33 132L38 90L42 132L51 129L47 82L47 51L56 78L64 75L56 39L47 30ZM28 44L38 56L47 44M29 61L38 67L47 61M30 73L38 77L46 73"/></svg><div class="anatomy-panel"><strong>ANATOLAB</strong><i></i><i></i><i></i></div></div>';
- return `<div class="project-art"><span class="art-label">${label}</span>${inner}</div>`;
+ else inner=`<img src="${esc(p.content.image)}" alt="AnatoLab application screenshot showing the 3D muscle model and information panel" class="project-preview-img" width="1917" height="1168" loading="lazy" decoding="async" />`;
+ return `<div class="project-art">${isAnatolab?'':`<span class="art-label">${label}</span>`}${inner}</div>`;
 }
 function renderProjects(){
  const c=COPY,list=visibleProjects();

@@ -29,3 +29,6 @@ html[data-motion=off] *,html[data-motion=off] *:before{animation-play-state:paus
 @media(max-width:900px){.organization-card{gap:25px;grid-template-columns:.7fr 2fr}.organization-content h3{font-size:24px}}
 @media(max-width:700px){.organization-card{grid-template-columns:1fr;gap:22px}.organization-meta{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 15px}.organization-meta .mono{width:100%}.organization-kind,.organization-ongoing{margin:0}.organization-content h3{font-size:26px}}
 @media print{.organization-card{display:block;break-inside:avoid;padding:14pt 0;border-color:#ccc}.organization-meta{display:block;color:#444}.organization-meta>span{margin-right:10pt}.organization-content h3{font-size:15pt;margin-top:8pt}.organization-name,.organization-content ul{font-size:10pt;color:#444}.organization-kind{border:0;padding:0}.organization-ongoing{color:#333}.export-organization-note{display:none}}
+
+.project-art:has(.project-preview-img){padding:0;min-height:0;aspect-ratio:1917/1168;overflow:hidden;background:#080b10}
+.project-preview-img{width:100%;height:100%;object-fit:contain;display:block}

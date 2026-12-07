@@ -1,0 +1,16 @@
+{
+  "name": "falvian-network-portfolio",
+  "version": "3.2.0",
+  "private": true,
+  "description": "English networking and systems portfolio for Muhammad Falvian Kemal Pasha, with PDF export.",
+  "scripts": {
+    "dev": "node scripts/server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/server.mjs --dist",
+    "check": "node scripts/check.mjs",
+    "test": "node --test scripts/pdf.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

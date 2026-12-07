@@ -1,0 +1,189 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en-US) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [9 0 R 11 0 R 13 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3423 >>
+stream
+q 1.0000 1.0000 1.0000 rg 0 0 595.28 841.89 re f Q
+BT /F2 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 803.89 Tm (FALVIAN / NETWORKS / SYSTEMS / SECURITY) Tj ET
+q 0.0627 0.1725 0.2157 rg 0 636.89 595.28 205 re f Q
+BT /F2 24 Tf 0.7216 0.9412 0.4902 rg 1 0 0 1 46 799.89 Tm (falvian.) Tj ET
+BT /F2 28 Tf 0.9608 0.9686 0.9373 rg 1 0 0 1 46 749.89 Tm (Muhammad Falvian) Tj ET
+BT /F2 28 Tf 0.9608 0.9686 0.9373 rg 1 0 0 1 46 714.89 Tm (Kemal Pasha) Tj ET
+BT /F1 11 Tf 0.8392 0.8863 0.7961 rg 1 0 0 1 46 679.89 Tm (Informatics / Brawijaya University) Tj ET
+BT /F1 9 Tf 0.7098 0.7804 0.6471 rg 1 0 0 1 46 658.89 Tm (Semester 5 / Networking specialization) Tj ET
+BT /F2 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 606.89 Tm (mfalviankp@gmail.com) Tj ET
+BT /F2 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 589.89 Tm (LinkedIn / Falvian Pasha) Tj ET
+BT /F2 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 572.89 Tm (GitHub / mfalviankp) Tj ET
+BT /F2 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 537.89 Tm (PROFESSIONAL PROFILE) Tj ET
+BT /F1 10 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 515.89 Tm (I'm Muhammad Falvian Kemal Pasha, a fifth-semester Informatics student at Brawijaya University specializing in) Tj ET
+BT /F1 10 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 500.89 Tm (networking. I'm interested in how data moves, how system components work together, and how measurements) Tj ET
+BT /F1 10 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 485.89 Tm (help trace a problem.) Tj ET
+BT /F2 9 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 458.89 Tm (Open to internships in networking, IT infrastructure, NOC, and network security.) Tj ET
+BT /F2 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 420.89 Tm (EDUCATION) Tj ET
+BT /F2 12 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 397.89 Tm (Brawijaya University) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 378.89 Tm (Informatics / Networking specialization / Semester 5) Tj ET
+BT /F2 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 339.89 Tm (SKILLS & TOOLS) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 324.89 m 549.28 324.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 304.89 Tm (Routing & networking) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 287.89 Tm (TCP/IP / Subnetting / OSPF / FRRouting / vtysh / BGP fundamentals) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 262.89 m 549.28 262.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 242.89 Tm (Systems & infrastructure) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 225.89 Tm (Linux / Ubuntu / VMware / Docker / Kubernetes K3s / Calico CNI / Open5GS / UERANSIM) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 200.89 m 549.28 200.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 180.89 Tm (Security & diagnostics) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 163.89 Tm (Suricata IDS/IPS / Wireshark / tcpdump / ping / traceroute / curl / Log analysis) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 138.89 m 549.28 138.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 118.88999999999999 Tm (Research & development) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 101.88999999999999 Tm (QoS metrics / SDN / PBR concepts / Python / C# / Unity / Technical documentation) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 43.889999999999986 m 549.28 43.889999999999986 l S Q
+BT /F1 7 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 26.889999999999986 Tm (FALVIAN KEMAL / PORTFOLIO) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 533.28 26.889999999999986 Tm (01) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46 603.89 146.66500000000002 617.89] /Border [0 0 0] /A << /S /URI /URI (mailto:mfalviankp@gmail.com) >> >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46 586.89 150.54399999999998 600.89] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/falvian-pasha-729633322) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46 569.89 130.519 583.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mfalviankp) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R 8 0 R] >>
+endobj
+10 0 obj
+<< /Length 3948 >>
+stream
+q 1.0000 1.0000 1.0000 rg 0 0 595.28 841.89 re f Q
+BT /F2 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 803.89 Tm (FALVIAN / SELECTED PROJECTS) Tj ET
+BT /F2 22 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 771.89 Tm (SELECTED PROJECTS) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 748.89 Tm (Personal and academic project experience) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 712.89 m 549.28 712.89 l S Q
+BT /F2 13 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 691.89 Tm (NETRADAR) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 671.89 Tm (Personal project ∑ in development) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 653.89 Tm (A local-network observability dashboard for configuration, traffic, latency, and Wi-Fi intelligence through APIs and WebSocket) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 640.89 Tm (telemetry.) Tj ET
+BT /F1 7.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 622.89 Tm (FastAPI / React / TypeScript / WebSocket / Wi-Fi Monitoring) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 596.89 m 549.28 596.89 l S Q
+BT /F2 13 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 575.89 Tm (A 5G network, from core to connectivity.) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 555.89 Tm (Completed lab ∑ team project) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 537.89 Tm (Container-based 5G Standalone implementation with Open5GS and Kubernetes K3s, tested through internet access.) Tj ET
+BT /F1 7.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 519.89 Tm (Open5GS / K3s / Calico / UERANSIM / Wireshark) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 493.89 m 549.28 493.89 l S Q
+BT /F2 13 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 472.89 Tm (Detecting traffic. Understanding prevention.) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 452.89 Tm (Completed lab) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 434.89 Tm (Suricata IDS/IPS experiments using ICMP/HTTP rules and log-based verification of alerts and blocking.) Tj ET
+BT /F1 7.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 416.89 Tm (Suricata / Linux / IDS / IPS / local.rules / eve.json) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 390.89 m 549.28 390.89 l S Q
+BT /F2 13 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 369.89 Tm (Understanding networks through routing.) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 349.89 Tm (Academic lab) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 331.89 Tm (Exploring multi-area OSPF: FRR configuration, adjacency, ABRs, and connectivity troubleshooting.) Tj ET
+BT /F1 7.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 313.89 Tm (OSPF / FRRouting / vtysh / Multi-area) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 287.89 m 549.28 287.89 l S Q
+BT /F2 13 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 266.89 Tm (Investigating network service quality.) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 246.89 Tm (Research proposal stage) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 228.89 Tm (A research design comparing OSPF with and without Policy-Based Routing in SDN, using four QoS metrics.) Tj ET
+BT /F1 7.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 210.89 Tm (SDN / OSPF / PBR / QoS / Research Design) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 184.89 m 549.28 184.89 l S Q
+BT /F2 13 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 163.89 Tm (AnatoLab. Exploring anatomy in 3D.) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 143.89 Tm (Computer Graphics project) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 125.88999999999999 Tm (A Unity desktop learning app for exploring anatomy and muscles through 3D object selection and information panels.) Tj ET
+BT /F1 7.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 107.88999999999999 Tm (Unity 6 / C# / 3D Interaction / Desktop UI) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 43.889999999999986 m 549.28 43.889999999999986 l S Q
+BT /F1 7 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 26.889999999999986 Tm (FALVIAN KEMAL / PORTFOLIO) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 533.28 26.889999999999986 Tm (02) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R  >>
+endobj
+12 0 obj
+<< /Length 4138 >>
+stream
+q 1.0000 1.0000 1.0000 rg 0 0 595.28 841.89 re f Q
+BT /F2 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 803.89 Tm (FALVIAN / ORGANIZATIONS & COMMITTEES) Tj ET
+BT /F2 18 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 771.89 Tm (ORGANIZATIONS & COMMITTEES) Tj ET
+BT /F1 9 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 746.89 Tm (Experience in student organizations, team leadership, and event operations.) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 714.89 m 549.28 714.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 695.89 Tm (Informatics Department Student Association \(HDTI\)) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 695.89 Tm (Apr 2026 - Present) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 681.89 Tm (Malang) Tj ET
+BT /F2 7.5 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 417.28 667.89 Tm (Ongoing) Tj ET
+BT /F2 9 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 659.89 Tm (Human Resources Development Staff) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 641.89 Tm (-) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 58 641.89 Tm (Plan and deliver training, seminars, and programs to develop Informatics students' technical and interpersonal skills.) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 615.89 m 549.28 615.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 596.89 Tm (BIOS \(Internal Sports and Arts Organization\)) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 596.89 Tm (Mar 2025 - Dec 2025) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 582.89 Tm (Malang) Tj ET
+BT /F2 9 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 572.89 Tm (Esports Staff) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 554.89 Tm (-) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 58 554.89 Tm (Planned and managed activities and internal tournaments to strengthen student connections.) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 528.89 m 549.28 528.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 509.89 Tm (TEKRA 2026 \(Technology and Creativity Arena\)) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 509.89 Tm (Mar 2026 - Jun 2026) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 495.89 Tm (Malang) Tj ET
+BT /F2 9 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 485.89 Tm (Event Chair) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 467.89 Tm (-) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 58 467.89 Tm (Led and coordinated all divisions in planning and delivering a technology competition.) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 441.89 m 549.28 441.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 422.89 Tm (INTRIVIA 2026 \(Informatics Introduction Environments Education\)) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 422.89 Tm (May 2026 - Oct 2026) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 408.89 Tm (Malang) Tj ET
+BT /F2 9 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 398.89 Tm (Head of Logistics) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 380.89 Tm (-) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 58 380.89 Tm (Led the division, delegated tasks, and supervised members in managing event logistics and infrastructure.) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 354.89 m 549.28 354.89 l S Q
+BT /F2 10 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 335.89 Tm (MAGANG GO 2026) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 335.89 Tm (May 2026 - Oct 2026) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 417.28 321.89 Tm (Malang) Tj ET
+BT /F2 9 Tf 0.0627 0.1725 0.2157 rg 1 0 0 1 46 311.89 Tm (Head of Logistics) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 293.89 Tm (-) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 58 293.89 Tm (Led and coordinated equipment division members in planning, recording, and providing the physical inventory needed for the) Tj ET
+BT /F1 8.5 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 58 281.89 Tm (program.) Tj ET
+q 0.8235 0.8824 0.9059 RG .7 w 46 43.889999999999986 m 549.28 43.889999999999986 l S Q
+BT /F1 7 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 46 26.889999999999986 Tm (FALVIAN KEMAL / PORTFOLIO) Tj ET
+BT /F1 8 Tf 0.2941 0.3961 0.4471 rg 1 0 0 1 533.28 26.889999999999986 Tm (03) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R  >>
+endobj
+14 0 obj
+<< /Title (Portfolio - Muhammad Falvian Kemal Pasha) /Author (Muhammad Falvian Kemal Pasha) /Subject (Networking, infrastructure and security) /Creator (Falvian Portfolio) >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000078 00000 n 
+0000000149 00000 n 
+0000000246 00000 n 
+0000000348 00000 n 
+0000003823 00000 n 
+0000003984 00000 n 
+0000004169 00000 n 
+0000004321 00000 n 
+0000004491 00000 n 
+0000008492 00000 n 
+0000008637 00000 n 
+0000012828 00000 n 
+0000012973 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 14 0 R >>
+startxref
+13164
+%%EOF

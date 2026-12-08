@@ -18,8 +18,41 @@ const modalTriggers=new Map();
 const demo={running:false,busy:false,tick:0,timer:null,values:Array.from({length:30},(_,i)=>15+Math.sin(i*.65)*5+Math.cos(i*.37)*3)};
 
 function visibleProjects(){const q=searchTerm.toLocaleLowerCase();return PROJECTS.filter(p=>(selectedFilter==='all'||p.category===selectedFilter)&&(!q||[p.id,p.type,...p.tags,p.content.title,p.content.desc].join(' ').toLocaleLowerCase().includes(q)));}
+function projectVideo(p){
+  const name=PROJECT_META[p.id]?.name||p.content.title;
+  return `<div class="project-art project-video" data-video-name="${esc(name)}"><div class="project-video-crop"><video class="project-preview-video" ${reducedMotion.matches?'':'autoplay'} muted loop playsinline disablepictureinpicture disableremoteplayback preload="metadata" poster="${esc(p.content.image)}" aria-label="${esc(name)} demo video"><source src="${esc(p.content.video)}" type="video/mp4">Your browser cannot play this video.</video></div><div class="project-video-controls"><button type="button" class="video-toggle" aria-label="Play ${esc(name)} demo video">Play</button><input class="video-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="${esc(name)} playback position"><span class="video-time" aria-hidden="true">0:00 / 0:00</span></div></div>`;
+}
+function initProjectVideos(){
+  const stamp=s=>{const n=Math.max(0,Math.floor(Number.isFinite(s)?s:0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');};
+  $$('#project-grid .project-video').forEach(frame=>{
+    const video=frame.querySelector('video'),toggle=frame.querySelector('.video-toggle'),seek=frame.querySelector('.video-seek'),time=frame.querySelector('.video-time');
+    video.muted=true;
+    let lastVideoState='';
+    const sync=()=>{
+      const nextState=[video.paused,Math.floor(video.currentTime),Math.floor(video.duration||0)].join(':');
+      if(nextState===lastVideoState)return;
+      lastVideoState=nextState;
+      const ready=Number.isFinite(video.duration)&&video.duration>0;
+      toggle.textContent=video.paused?'Play':'Pause';
+      toggle.setAttribute('aria-label',(video.paused?'Play ':'Pause ')+frame.dataset.videoName+' demo video');
+      seek.disabled=!ready;
+      seek.value=ready?String(video.currentTime/video.duration*100):'0';
+      seek.setAttribute('aria-valuetext',stamp(video.currentTime)+' of '+stamp(video.duration));
+      time.textContent=stamp(video.currentTime)+' / '+stamp(video.duration);
+    };
+    const crop=()=>{if(video.videoWidth&&video.videoHeight)frame.querySelector('.project-video-crop').style.aspectRatio=video.videoWidth+' / '+(video.videoHeight*0.974);sync();};
+    toggle.addEventListener('click',()=>{if(video.paused)video.play().catch(sync);else video.pause();});
+    seek.addEventListener('input',()=>{if(Number.isFinite(video.duration)&&video.duration>0){video.currentTime=Number(seek.value)/100*video.duration;sync();}});
+    ['play','pause','timeupdate','durationchange','ended'].forEach(event=>video.addEventListener(event,sync));
+    video.addEventListener('loadedmetadata',crop);
+    crop();
+  });
+}
+
 function projectVisual(p){
- const isAnatolab=p.id==='anatomy';
+  if(p.content.video)return projectVideo(p);
+  if(p.content.previewPending)return `<div class="project-art"><span class="art-label">DASHBOARD PREVIEW</span><p class="core-note">Dashboard screenshot coming soon</p></div>`;
+ const isAnatolab=Boolean(p.content.image);
  const label=p.id==='netradar'?'SIMULATED INTERFACE PREVIEW':(isAnatolab?'APPLICATION PREVIEW':'CONCEPT VIEW');
  let inner='';
  if(p.id==='netradar')inner=`<div class="netradar-preview" aria-hidden="true"><div class="preview-head"><span>NETRADAR</span><span>DEMO</span></div><div class="preview-values"><div><span>DOWNLOAD</span><strong>12.4</strong><span>Mbps</span></div><div><span>LATENCY</span><strong>28</strong><span>ms</span></div><div><span>PACKET LOSS</span><strong>0</strong><span>%</span></div></div><svg class="preview-chart" viewBox="0 0 400 90"><path d="M0 30H400M0 60H400M0 89H400" stroke="#29414c" fill="none"/><path d="M0 72L20 67L40 70L60 52L80 57L100 43L120 49L140 21L160 34L180 27L200 50L220 45L240 60L260 47L280 54L300 31L320 37L340 19L360 32L380 21L400 29" fill="none" stroke="#b8f07d" stroke-width="2.5"/></svg><div class="preview-bottom">REST / WEBSOCKET / WI-FI INTELLIGENCE</div></div>`;
@@ -27,7 +60,7 @@ function projectVisual(p){
  else if(p.id==='open5gs')inner='<div class="core-visual" aria-hidden="true"><span>UE</span><i></i><span>AMF</span><span>SMF</span><span>UPF</span></div><p class="core-note">Open5GS / K3s / Calico</p>';
  else if(p.id==='ospf')inner='<svg class="mini-topology" viewBox="0 0 400 150" role="img" aria-label="OSPF routing area illustration"><path d="M65 80H153L200 40L247 80H335M153 80L200 120L247 80M200 40V120"/><g><circle cx="65" cy="80" r="15"/><circle cx="153" cy="80" r="12"/><circle cx="200" cy="40" r="12"/><circle cx="247" cy="80" r="12"/><circle cx="200" cy="120" r="12"/><circle cx="335" cy="80" r="15"/></g><text x="35" y="121">AREA 1</text><text x="175" y="17">AREA 0</text><text x="309" y="121">AREA 2</text></svg>';
  else if(p.id==='qos')inner='<div class="research-pair" aria-hidden="true"><div>OSPF<small>BASELINE</small></div><div>OSPF + PBR<small>POLICY-BASED</small></div></div><p class="core-note">DELAY / JITTER / LOSS / THROUGHPUT</p>';
- else inner=`<img src="${esc(p.content.image)}" alt="AnatoLab application screenshot showing the 3D muscle model and information panel" class="project-preview-img" width="1917" height="1168" loading="lazy" decoding="async" />`;
+ else inner=`<img src="${esc(p.content.image)}" alt="${esc(p.content.imageAlt || (p.id === 'road_rush' ? 'ROAD RUSH gameplay showing the village road, traffic, score, and speed' : 'AnatoLab application showing the 3D muscle model and information panel'))}" class="project-preview-img" width="1917" height="1168" loading="lazy" decoding="async" />`;
  return `<div class="project-art">${isAnatolab?'':`<span class="art-label">${label}</span>`}${inner}</div>`;
 }
 function renderProjects(){
@@ -36,6 +69,7 @@ function renderProjects(){
  $('#project-count').textContent=`${list.length} ${c.count}`;
  $$('[data-filter]').forEach(b=>{const on=b.dataset.filter===selectedFilter;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
  $('#project-total').textContent=String(PROJECTS.length);
+  initProjectVideos();
 }
 function labChart(){const c=COPY;return `<div class="lab-chart"><h3>${c.metricsTitle}</h3><div class="lab-bar-row"><span>UPF gateway</span><div class="lab-bar"><i style="width:29.8%"></i></div><strong>4.056 ms</strong></div><div class="lab-bar-row"><span>8.8.8.8</span><div class="lab-bar"><i style="width:100%"></i></div><strong>13.617 ms</strong></div><p>${c.metricsNote}</p></div>`;}
 function renderCase(id){

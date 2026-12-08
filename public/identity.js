@@ -32,6 +32,10 @@ const PROJECT_META = {
   }
 };
 
+PROJECT_META.road_rush = {name: "ROAD RUSH", date: "2026", kind: "Course project"};
+
+PROJECT_META.camperz = {name: "Camperz", date: "2026", kind: "Course project"};
+
 const JOURNEY = [
   {
     "key": "routing",
@@ -117,7 +121,7 @@ const CERTIFICATIONS = [];
 const ORGANIZATIONS = [
   {
     "id": "hdti",
-    "name": "Informatics Department Student Association (HDTI)",
+    "name": "Himpunan Mahasiswa Departemen Teknik Informatika (HMDTIF)",
     "location": "Malang",
     "category": "organization",
     "ongoing": true,

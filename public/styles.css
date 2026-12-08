@@ -32,3 +32,15 @@ html[data-motion=off] *,html[data-motion=off] *:before{animation-play-state:paus
 
 .project-art:has(.project-preview-img){padding:0;min-height:0;aspect-ratio:1917/1168;overflow:hidden;background:#080b10}
 .project-preview-img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* Project video presentation and title-bar crop. */
+.project-art.project-video{display:block;padding:0;min-height:0;aspect-ratio:auto;overflow:hidden;background:#080b10}
+.project-video-crop{position:relative;aspect-ratio:1917/1136;overflow:hidden;background:#080b10}
+.project-video-crop .project-preview-video{position:absolute;left:0;top:-2.6695%;width:100%;height:102.6695%;object-fit:cover;object-position:center bottom;display:block}
+.project-video-controls{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#0b1219;color:#dce8ed}
+.video-toggle{flex:0 0 60px;padding:7px 8px;border:1px solid #29414c;border-radius:6px;background:#14232b;color:#dce8ed;font:inherit;font-size:12px;line-height:1;cursor:pointer}
+.video-toggle:hover{color:#b8f07d;border-color:#b8f07d}
+.video-seek{flex:1;min-width:0;margin:0;accent-color:#b8f07d;cursor:pointer}
+.video-toggle:focus-visible,.video-seek:focus-visible{outline:2px solid #b8f07d;outline-offset:3px}
+.video-time{flex-shrink:0;font:11px ui-monospace,monospace;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:450px){.project-video-controls{gap:8px;padding:8px 10px}.video-toggle{flex-basis:50px}.video-time{font-size:10px}}

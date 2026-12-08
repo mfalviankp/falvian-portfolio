@@ -371,7 +371,8 @@ const PROJECTS = [
     "featured": false,
     "content": {
       "title": "AnatoLab. Exploring anatomy in 3D.",
-      "image": "C:\\Users\\falvian kemal\\OneDrive\\Pictures\\Screenshots\\Screenshot 2026-12-07 185705.png",
+      "image": "./Screenshot%202026-12-07%20180604.png",
+      "video": "./anatolab-demo.mp4",
       "status": "Computer Graphics project",
       "desc": "A Unity desktop learning app for exploring anatomy and muscles through 3D object selection and information panels.",
       "context": "A Computer Graphics project bringing interactive anatomy exploration to desktop. It combines scene composition, C# programming, and interface design.",
@@ -396,6 +397,89 @@ const PROJECTS = [
     }
   }
 ];
+
+PROJECTS.push({
+  "id": "road_rush",
+  "category": "development",
+  "repository": "https://github.com/mfalviankp/ROAD_RUSH",
+  "tags": [
+    "Unity",
+    "C#",
+    "3D Gameplay",
+    "Desktop Game"
+  ],
+  "type": "GAME DEVELOPMENT / COMPUTER GRAPHICS",
+  "featured": false,
+  "content": {
+    "title": "ROAD RUSH. A three-lane driving game.",
+    "desc": "An offline Windows driving game built in Unity, featuring lane switching, increasing traffic, and locally saved high scores.",
+    "status": "Computer Graphics project",
+    "image": "./road-rush-gameplay.png",
+    "video": "./road-rush-demo.mp4",
+    "context": "A Computer Graphics course project that turns a three-lane village road into an interactive 3D driving game. Players avoid traffic and aim to beat their previous score.",
+    "work": [
+      "Built lane-switching gameplay with keyboard controls and traffic avoidance.",
+      "Created a low-poly village environment with houses, trees, roadside buildings, and varied vehicles.",
+      "Connected distance and overtaking to scoring, with an increasing traffic challenge and locally saved records.",
+      "Presented score, record, speed, lane controls, and pause controls in the gameplay interface."
+    ],
+    "validation": "The repository documents offline Windows play, lane switching, increasing traffic, scoring, and locally saved records. The supplied gameplay capture shows the score, record, speed, and lane controls.",
+    "learning": "Practiced C# gameplay logic, 3D scene composition, and keeping the interface aligned with the game state.",
+    "note": "Academic project. Preview captured from the actual game; no performance benchmark is claimed.",
+    "results": [
+      [
+        "3 lanes",
+        "Lane-switching gameplay"
+      ],
+      [
+        "Windows",
+        "Offline desktop game"
+      ]
+    ]
+  }
+});
+
+PROJECTS.push({
+  "id": "camperz",
+  "category": "development",
+  "repository": "https://github.com/mfalviankp/Camperz",
+  "tags": [
+    "Laravel 12",
+    "PHP",
+    "MySQL",
+    "Blade",
+    "QR Code"
+  ],
+  "type": "WEB DEVELOPMENT / RENTAL MANAGEMENT",
+  "featured": false,
+  "content": {
+    "title": "Camperz. Camping equipment rental management.",
+    "desc": "A Laravel web application for camping equipment rentals, connecting customer bookings with stock management, QR pickup and returns, and financial reports.",
+    "status": "Web Programming course project",
+    "image": "./camperz-dashboard.png",
+    "previewPending": true,
+    "imageAlt": "Camperz administration dashboard",
+    "context": "A Web Programming course project for small camping rental businesses. Camperz brings the customer rental journey and the administrator workflow into one web application.",
+    "work": [
+      "Customer catalog, rental cart, checkout, simulated payments, QR e-tickets, transaction history, and notifications.",
+      "Administrator dashboard, stock management, QR-based pickup and return processing, item inspection, and fines.",
+      "Financial reporting with PDF export, using Laravel 12, Blade templates, vanilla CSS and JavaScript, and MySQL."
+    ],
+    "validation": "The repository documents the customer and administrator workflows, including QR e-tickets, stock management, inspections, and PDF financial reports. Payments are simulated.",
+    "learning": "Connected a relational data model with Laravel controllers, session-based access, Blade views, QR workflows, and PDF reporting.",
+    "note": "Academic course project. Payment confirmation is simulated; this is not a live payment service.",
+    "results": [
+      [
+        "2 roles",
+        "Customer and administrator"
+      ],
+      [
+        "QR + PDF",
+        "Rental tickets and reports"
+      ]
+    ]
+  }
+});
 
 const SKILLS = [
   {

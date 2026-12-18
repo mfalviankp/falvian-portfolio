@@ -20,7 +20,7 @@ const demo={running:false,busy:false,tick:0,timer:null,values:Array.from({length
 function visibleProjects(){const q=searchTerm.toLocaleLowerCase();return PROJECTS.filter(p=>(selectedFilter==='all'||p.category===selectedFilter)&&(!q||[p.id,p.type,...p.tags,p.content.title,p.content.desc].join(' ').toLocaleLowerCase().includes(q)));}
 function projectVideo(p){
   const name=PROJECT_META[p.id]?.name||p.content.title;
-  return `<div class="project-art project-video" data-video-name="${esc(name)}"><div class="project-video-crop"><video class="project-preview-video" ${reducedMotion.matches?'':'autoplay'} muted loop playsinline disablepictureinpicture disableremoteplayback preload="metadata" poster="${esc(p.content.image)}" aria-label="${esc(name)} demo video"><source src="${esc(p.content.video)}" type="video/mp4">Your browser cannot play this video.</video></div><div class="project-video-controls"><button type="button" class="video-toggle" aria-label="Play ${esc(name)} demo video">Play</button><input class="video-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="${esc(name)} playback position"><span class="video-time" aria-hidden="true">0:00 / 0:00</span></div></div>`;
+  return `<div class="project-art project-video" data-video-name="${esc(name)}" data-video-crop="${esc(p.content.videoCropTop??0.026)}"><div class="project-video-crop"><video class="project-preview-video" ${reducedMotion.matches?'':'autoplay'} muted loop playsinline disablepictureinpicture disableremoteplayback preload="metadata" poster="${esc(p.content.image)}" aria-label="${esc(name)} demo video"><source src="${esc(p.content.video)}" type="video/mp4">Your browser cannot play this video.</video></div><div class="project-video-controls"><button type="button" class="video-toggle" aria-label="Play ${esc(name)} demo video">Play</button><input class="video-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="${esc(name)} playback position"><span class="video-time" aria-hidden="true">0:00 / 0:00</span></div></div>`;
 }
 function initProjectVideos(){
   const stamp=s=>{const n=Math.max(0,Math.floor(Number.isFinite(s)?s:0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');};
@@ -40,7 +40,13 @@ function initProjectVideos(){
       seek.setAttribute('aria-valuetext',stamp(video.currentTime)+' of '+stamp(video.duration));
       time.textContent=stamp(video.currentTime)+' / '+stamp(video.duration);
     };
-    const crop=()=>{if(video.videoWidth&&video.videoHeight)frame.querySelector('.project-video-crop').style.aspectRatio=video.videoWidth+' / '+(video.videoHeight*0.974);sync();};
+    const crop=()=>{
+      const raw=Number(frame.dataset.videoCrop),fraction=Number.isFinite(raw)?Math.min(0.4,Math.max(0,raw)):0.026,visible=1-fraction;
+      video.style.top=-(fraction/visible*100)+'%';
+      video.style.height=(100/visible)+'%';
+      if(video.videoWidth&&video.videoHeight)frame.querySelector('.project-video-crop').style.aspectRatio=video.videoWidth+' / '+(video.videoHeight*visible);
+      sync();
+    };
     toggle.addEventListener('click',()=>{if(video.paused)video.play().catch(sync);else video.pause();});
     seek.addEventListener('input',()=>{if(Number.isFinite(video.duration)&&video.duration>0){video.currentTime=Number(seek.value)/100*video.duration;sync();}});
     ['play','pause','timeupdate','durationchange','ended'].forEach(event=>video.addEventListener(event,sync));

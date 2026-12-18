@@ -179,6 +179,8 @@ const PROJECTS = [
     "type": "PERSONAL PROJECT / OBSERVABILITY",
     "content": {
       "title": "NETRADAR",
+      "video": "./netradar-demo.mp4",
+      "videoCropTop": 0.132,
       "status": "Personal project · in development",
       "desc": "A local-network observability dashboard for configuration, traffic, latency, and Wi-Fi intelligence through APIs and WebSocket telemetry.",
       "context": "A personal project for understanding local-network conditions in one dashboard. A FastAPI backend collects data on Windows, while React and TypeScript present configuration, traffic, connectivity, and wireless information.",
@@ -189,7 +191,7 @@ const PROJECTS = [
       ],
       "validation": "Configuration, traffic, latency, and telemetry endpoints were tested during local development. Sequential WebSocket messages were received and the frontend build succeeded. The project remains in development; anomaly detection and automated alerts are future work.",
       "learning": "Connecting network measurements to UI state, managing telemetry updates, and distinguishing available data from unavailable measurements.",
-      "note": "Private network information is not displayed. The portfolio demo uses simulated data and does not connect to visitor devices. Alerting is not presented as a production feature.",
+      "note": "The preview is a recording of the local application. The separate interactive demo uses simulated data and does not connect to visitor devices. Alerting is not presented as a production feature.",
       "results": [
         [
           "REST + WebSocket",

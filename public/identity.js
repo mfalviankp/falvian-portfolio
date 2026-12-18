@@ -124,8 +124,8 @@ const ORGANIZATIONS = [
     "name": "Himpunan Mahasiswa Departemen Teknik Informatika (HMDTIF)",
     "location": "Malang",
     "category": "organization",
-    "ongoing": true,
-    "period": "Apr 2026 – Present",
+    "ongoing": false,
+    "period": "Apr 2026 – Dec 2026",
     "role": "Human Resources Development Staff",
     "points": [
       "Plan and deliver training, seminars, and programs to develop Informatics students’ technical and interpersonal skills.",

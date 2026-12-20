@@ -458,8 +458,9 @@ PROJECTS.push({
     "title": "Camperz. Camping equipment rental management.",
     "desc": "A Laravel web application for camping equipment rentals, connecting customer bookings with stock management, QR pickup and returns, and financial reports.",
     "status": "Web Programming course project",
-    "image": "./camperz-dashboard.png",
-    "previewPending": true,
+    "video": "./camperz-demo.mp4",
+    "videoCropTop": 0,
+    "previewPending": false,
     "imageAlt": "Camperz administration dashboard",
     "context": "A Web Programming course project for small camping rental businesses. Camperz brings the customer rental journey and the administrator workflow into one web application.",
     "work": [

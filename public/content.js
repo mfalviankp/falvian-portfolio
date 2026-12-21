@@ -484,6 +484,44 @@ PROJECTS.push({
   }
 });
 
+PROJECTS.push({
+  "id": "mediguard",
+  "category": "development",
+  "repository": "https://github.com/FarezaA/Mediguard",
+  "tags": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Material 3",
+    "Android"
+  ],
+  "type": "ANDROID / TEAM DEVELOPMENT",
+  "featured": false,
+  "content": {
+    "title": "MediGuard. Medication adherence monitoring.",
+    "desc": "An Android app for medication schedules, intake records, and patient–caregiver monitoring, developed as a team.",
+    "status": "Team project",
+    "context": "Group development of a Kotlin and Jetpack Compose application connecting patients and caregivers through Medication Rooms.",
+    "work": [
+      "Medication Rooms with patient approval, invitations, and configurable caregiver access.",
+      "Medication schedules, reminders, intake records, and photo-supported caregiver verification.",
+      "Activity history, adherence statistics, notifications, and patient/caregiver role switching."
+    ],
+    "validation": "The README reports successful Kotlin compilation, unit tests covering business rules and authorization, and debug APK assembly.",
+    "learning": "Role-based UI, shared data, privacy controls, and transparent tracking states.",
+    "note": "Developed collaboratively; features and documented results describe the team’s application.",
+    "results": [
+      [
+        "Android",
+        "Kotlin + Jetpack Compose"
+      ],
+      [
+        "2 roles",
+        "Patient and caregiver"
+      ]
+    ]
+  }
+});
+
 const SKILLS = [
   {
     "title": "Routing & networking",

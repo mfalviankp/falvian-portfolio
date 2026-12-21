@@ -36,6 +36,8 @@ PROJECT_META.road_rush = {name: "ROAD RUSH", date: "2026", kind: "Course project
 
 PROJECT_META.camperz = {name: "Camperz", date: "2026", kind: "Course project"};
 
+PROJECT_META.mediguard = {name: "MediGuard", date: "2026", kind: "Team project"};
+
 const JOURNEY = [
   {
     "key": "routing",

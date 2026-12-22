@@ -498,6 +498,9 @@ PROJECTS.push({
   "featured": false,
   "content": {
     "title": "MediGuard. Medication adherence monitoring.",
+    "video": "./mediguard-demo.mp4",
+    "videoCropTop": 0,
+    "videoPortrait": true,
     "desc": "An Android app for medication schedules, intake records, and patient–caregiver monitoring, developed as a team.",
     "status": "Team project",
     "context": "Group development of a Kotlin and Jetpack Compose application connecting patients and caregivers through Medication Rooms.",

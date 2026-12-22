@@ -44,3 +44,10 @@ html[data-motion=off] *,html[data-motion=off] *:before{animation-play-state:paus
 .video-toggle:focus-visible,.video-seek:focus-visible{outline:2px solid #b8f07d;outline-offset:3px}
 .video-time{flex-shrink:0;font:11px ui-monospace,monospace;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:450px){.project-video-controls{gap:8px;padding:8px 10px}.video-toggle{flex-basis:50px}.video-time{font-size:10px}}
+
+/* Portrait recordings preserve the complete mobile screen. */
+.project-art.project-video-portrait{padding:24px 24px 0;background:radial-gradient(ellipse at top,#203b46,#101c25 75%)}
+.project-video-portrait .project-video-crop{width:min(100%,240px);margin:0 auto;aspect-ratio:438/986;border-radius:20px 20px 0 0;box-shadow:0 12px 44px #0005}
+.project-video-portrait .project-preview-video{object-fit:contain;object-position:center}
+.project-video-portrait .project-video-controls{margin:24px -24px 0;border-top:1px solid #29414c}
+@media(max-width:450px){.project-art.project-video-portrait{padding:18px 18px 0}.project-video-portrait .project-video-crop{width:min(100%,220px)}.project-video-portrait .project-video-controls{margin:18px -18px 0}}

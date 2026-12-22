@@ -118,7 +118,17 @@ const EXPERIENCES = [
   }
 ];
 
-const CERTIFICATIONS = [];
+const CERTIFICATIONS = [{
+  id: "networking-basics",
+  title: "Networking Basics",
+  issuer: "Cisco Networking Academy",
+  year: "2026",
+  issued: "21 Dec 2026",
+  category: "Networking",
+  type: "Certificate of Course Completion",
+  description: "Network communication, Ethernet, IPv4 and IPv6 addressing, routing fundamentals, and connectivity troubleshooting.",
+  url: "./networking-basics-certificate.pdf"
+}];
 
 const ORGANIZATIONS = [
   {

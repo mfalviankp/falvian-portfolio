@@ -88,7 +88,7 @@ const COPY = {
   "organizationLabel": "Organization",
   "committeeLabel": "Event committee",
   "organizationOngoing": "Ongoing",
-  "exportOrganizationNote": "Organizational and committee experiences are also included in the PDF. The summary includes key contributions; the complete format includes all contributions.",
+  "exportOrganizationNote": "Certifications and organizational experiences are also included in the PDF. The summary includes key contributions; the complete format includes all contributions.",
   "navJourney": "Journey",
   "navExperience": "Experience",
   "heroEyebrow": "INFORMATICS · BRAWIJAYA UNIVERSITY",

@@ -56,7 +56,7 @@
   "organizationIntro": "Experience in student organizations, team leadership, and event operations.",
   "present": "Ongoing"
 };
-  function build({profile,projects,skills,copy,organizations=[],lang='en',format='summary',selectedIds}={}){
+  function build({profile,projects,skills,copy,organizations=[],certifications=[],lang='en',format='summary',selectedIds}={}){
     if(!profile?.name||!Array.isArray(projects)||!skills||!copy)throw new Error('Portfolio data is required.');
     if(lang!=='en')throw new Error('Unsupported language.');
     if(!['summary','complete'].includes(format))throw new Error('Unsupported PDF format.');
@@ -88,6 +88,26 @@
       if(y+30+rows.length*13>BOTTOM)y=next(l.skills);
       page.line(M,y,W-M,y);y+=20;page.text(M,y,s.title,10,true);y+=17;
       y=page.para(M,y,s.tags.join(' / '),W-2*M,8.5,13);y+=12;
+    }
+    if(certifications.length){
+      const heading='CERTIFICATIONS';
+      const first=certifications[0];
+      const firstHeight=40+lines(first.title,11,W-2*M,true).length*15+lines((first.issuer||'')+' / Issued '+(first.issued||first.year||''),8.5,W-2*M).length*13+lines(first.type||'Certificate',8.5,W-2*M).length*13+22;
+      if(y+firstHeight>BOTTOM)y=next(heading);
+      page.text(M,y,heading,8,true,C.muted);y+=22;
+      for(const c of certifications){
+        const detail=(c.issuer||'')+' / Issued '+(c.issued||c.year||'');
+        const description=format==='complete'?(c.description||''):'';
+        const height=lines(c.title,11,W-2*M,true).length*15+lines(detail,8.5,W-2*M).length*13+lines(c.type||'Certificate',8.5,W-2*M).length*13+(description?lines(description,8.5,W-2*M).length*13+6:0)+30;
+        if(y+height>BOTTOM)y=next(heading+' / '+l.continue);
+        page.line(M,y,W-M,y);y+=18;
+        y=page.para(M,y,c.title,W-2*M,11,15,true,C.ink);y+=3;
+        y=page.para(M,y,detail,W-2*M,8.5,13);
+        y=page.para(M,y,c.type||'Certificate',W-2*M,8.5,13);
+        if(description){y+=6;y=page.para(M,y,description,W-2*M,8.5,13);}
+        if(String(c.url||'').startsWith('https://')){y+=5;page.link(M,y,'View credential',c.url,8);y+=13;}
+        y+=18;
+      }
     }
     y=next(format==='summary'?l.projects:l.full+' / 01');
     if(format==='summary'){

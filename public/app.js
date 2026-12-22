@@ -92,6 +92,9 @@ function renderJourney(){
 }
 function renderCredentials(){
  $('#credentials').hidden=CERTIFICATIONS.length===0;
+ $('#certification-nav').hidden=CERTIFICATIONS.length===0;
+ $('#credential-filters').hidden=new Set(CERTIFICATIONS.map(c=>c.category||'Other')).size<2;
+ $('#credentials .carousel-actions').hidden=CERTIFICATIONS.length<2;
  if(!CERTIFICATIONS.length)return;
  const categories=['all',...new Set(CERTIFICATIONS.map(c=>c.category||'Other'))];
  if(!categories.includes(credentialCategory))credentialCategory='all';
@@ -99,7 +102,8 @@ function renderCredentials(){
  const list=CERTIFICATIONS.filter(c=>credentialCategory==='all'||(c.category||'Other')===credentialCategory);
  credentialIndex=Math.max(0,Math.min(credentialIndex,list.length-1));
  const c=list[credentialIndex];
- $('#credential-card').innerHTML=c?`<article class="credential-entry"><p class="eyebrow">${esc(c.year||'')} / ${esc(c.issuer||'')}</p><h4>${esc(c.title)}</h4>${safeUrl(c.url)?`<a class="text-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${COPY.credentialView}</a>`:''}</article>`:'';
+ const href=c?(safeUrl(c.url)||(/^\.\/[a-z0-9-]+\.pdf$/i.test(c.url||'')?c.url:'')):'';
+ $('#credential-card').innerHTML=c?`<article class="credential-entry"><div class="credential-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 20 6v6c0 4-4 7-8 9-4-2-8-5-8-9V6Z"/><path d="m8 12 3 3 5-6"/></svg></div><div class="credential-details"><p class="eyebrow">${esc(c.issuer||'')}</p><h3>${esc(c.title)}</h3><p class="credential-type">${esc(c.type||'Certificate')}</p><p class="credential-date">Issued ${esc(c.issued||c.year||'')}</p>${c.description?`<p class="credential-description">${esc(c.description)}</p>`:''}${href?`<a class="button secondary small" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${COPY.credentialView} (PDF)</a>`:''}</div></article>`:'';
  $('#credential-count').textContent=`${list.length?credentialIndex+1:0} / ${list.length}`;
  $('#credential-prev').disabled=credentialIndex<=0;$('#credential-next').disabled=credentialIndex>=list.length-1;
 }
@@ -182,7 +186,7 @@ $$('.export-trigger').forEach(b=>b.addEventListener('click',()=>openExport(b)));
 $('#export-project-options').addEventListener('change',e=>{if(e.target.name==='projects'){if(e.target.checked)exportSelection.add(e.target.value);else exportSelection.delete(e.target.value);$('#export-error').textContent='';}});
 $('#select-all').addEventListener('click',()=>{exportSelection=new Set(PROJECTS.map(p=>p.id));renderExportChoices();$('#export-error').textContent='';});
 $('#select-focus').addEventListener('click',()=>{exportSelection=new Set(PROJECTS.filter(p=>p.category!=='development').map(p=>p.id));renderExportChoices();$('#export-error').textContent='';});
-$('#export-form').addEventListener('submit',e=>{e.preventDefault();const form=new FormData(e.currentTarget),ids=form.getAll('projects');if(!ids.length){$('#export-error').textContent=COPY.exportEmpty;return;}try{PortfolioPDF.download({profile:PROFILE,projects:PROJECTS,skills:SKILLS,copy:COPY,organizations:ORGANIZATIONS,format:form.get('format'),selectedIds:ids});$('#export-dialog').close();showToast(COPY.exportSuccess);}catch(error){$('#export-error').textContent=COPY.exportFailure;console.error('PDF export failed',error);}});
+$('#export-form').addEventListener('submit',e=>{e.preventDefault();const form=new FormData(e.currentTarget),ids=form.getAll('projects');if(!ids.length){$('#export-error').textContent=COPY.exportEmpty;return;}try{PortfolioPDF.download({profile:PROFILE,projects:PROJECTS,skills:SKILLS,copy:COPY,organizations:ORGANIZATIONS,certifications:CERTIFICATIONS,format:form.get('format'),selectedIds:ids});$('#export-dialog').close();showToast(COPY.exportSuccess);}catch(error){$('#export-error').textContent=COPY.exportFailure;console.error('PDF export failed',error);}});
 $('#email-link').href='mailto:'+PROFILE.email;$('#email-link').textContent=PROFILE.email;
 $('#copy-email').addEventListener('click',e=>copyText(PROFILE.email,COPY.emailCopied,e.currentTarget));
 $('#copy-profile').addEventListener('click',e=>copyText([COPY.profile,PROFILE.email,PROFILE.linkedin,PROFILE.github].filter(Boolean).join('\n'),COPY.copied,e.currentTarget));
@@ -199,7 +203,7 @@ function updateScroll(){
  const available=document.documentElement.scrollHeight-window.innerHeight;
  $('#reading-progress').style.width=(available>0?Math.min(100,Math.max(0,window.scrollY/available*100)):0)+'%';
  let active='';
- for(const id of ['journey','experience','projects','skills','organizations','connect']){const section=$('#'+id);if(!section.hidden&&section.getBoundingClientRect().top<=160)active=id;}
+ for(const id of ['journey','experience','projects','skills','credentials','organizations','connect']){const section=$('#'+id);if(!section.hidden&&section.getBoundingClientRect().top<=160)active=id;}
  if(available>0&&window.scrollY>=available-5)active='connect';
  $$('#main-nav a').forEach(a=>{const on=a.getAttribute('href')==='#'+active;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
 }

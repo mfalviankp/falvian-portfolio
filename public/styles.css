@@ -54,6 +54,24 @@ html[data-motion=off] *,html[data-motion=off] *:before{animation-play-state:paus
 
 /* Portrait recordings preserve the complete mobile screen. */
 .project-art.project-video-portrait{padding:24px 24px 0;background:radial-gradient(ellipse at top,#203b46,#101c25 75%)}
+/* Keep the portrait project beside other cards, with compact media and copy. */
+@media screen and (min-width:701px){
+.project-card:has(.project-video-portrait){grid-column:auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch;align-self:start}
+.project-card:has(.project-video-portrait) .project-art{padding:16px 12px 0;border-bottom:0;border-right:1px solid var(--line)}
+.project-card:has(.project-video-portrait) .project-video-crop{width:min(100%,180px);border-radius:12px 12px 0 0}
+.project-card:has(.project-video-portrait) .project-video-controls{gap:6px;padding:8px;margin:16px -12px 0}
+.project-card:has(.project-video-portrait) .video-toggle{flex-basis:40px;font-size:10px;padding:7px 4px}
+.project-card:has(.project-video-portrait) .video-time{font-size:9px}
+.project-card:has(.project-video-portrait) .card-copy{min-width:0;align-self:center;padding:20px}
+.project-card:has(.project-video-portrait) .card-copy h3{font-size:26px}
+.project-card:has(.project-video-portrait) .card-copy>p{font-size:14px;line-height:1.75;margin-bottom:16px}
+.project-card:has(.project-video-portrait) .card-meta{font-size:11px}
+.project-card:has(.project-video-portrait) .tags{gap:5px;margin-bottom:16px}
+.project-card:has(.project-video-portrait) .tags span{font-size:11px;padding:4px 6px}
+.project-card:has(.project-video-portrait) .card-actions{gap:6px;padding-top:16px}
+.project-card:has(.project-video-portrait) .card-actions .button{font-size:11px;padding:8px 9px;min-height:36px}
+}
+@media screen and (min-width:701px) and (max-width:1000px){.project-card:has(.project-video-portrait){display:block}.project-card:has(.project-video-portrait) .project-art{border-right:0;border-bottom:1px solid var(--line)}.project-card:has(.project-video-portrait) .project-video-crop{width:min(100%,140px)}}
 .project-video-portrait .project-video-crop{width:min(100%,240px);margin:0 auto;aspect-ratio:438/986;border-radius:20px 20px 0 0;box-shadow:0 12px 44px #0005}
 .project-video-portrait .project-preview-video{object-fit:contain;object-position:center}
 .project-video-portrait .project-video-controls{margin:24px -24px 0;border-top:1px solid #29414c}
